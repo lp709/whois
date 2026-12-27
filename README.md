@@ -13,5 +13,5 @@
 <code>pip install python-whois</code><br>
 <code>python3 app.py</code><br>
 <h3>exemplo:</h3><code> google.com</code><br><br>
-<h2>Biblioteca</h2>
+<h2>Bibliotecas</h2>
 <a href="https://pypi.org/project/python-whois/">python-whois</a>
