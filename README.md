@@ -7,6 +7,7 @@
 
 <h2>Modo de uso</h2><br>
 
+<code>git clone https://github.com/lp709/whois.git</code><br>
 <code>python3 -m venv .venv</code><br>
 <code>source .venv/bin/activate</code><br>
 <code>pip install python-whois</code><br>
